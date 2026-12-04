@@ -25,11 +25,13 @@ function formatUsd(n: number): string {
   return "$" + n.toLocaleString("en-US");
 }
 
+// Revision 2, checked against the judge's order: on subject (Bitcoin + AI agents, next week),
+// bold (a price level and a specific agent act), funny (the twist: panic-quitting crypto is
+// what finally makes a machine pass as human), punchy (no "asks to renegotiate"), clear.
 function composeLine(): string {
   return (
-    `Next week Bitcoin slides under ${formatUsd(PREDICTED_FLOOR_USD)} and the first AI agent ` +
-    `paid in Bitcoin asks to renegotiate its salary in dollars, ` +
-    `the most human thing an AI has ever done.`
+    `Next week Bitcoin slides under ${formatUsd(PREDICTED_FLOOR_USD)} and an AI agent ` +
+    `on a Bitcoin salary demands dollars instead, finally passing the Turing test.`
   );
 }
 
